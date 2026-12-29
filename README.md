@@ -1,68 +1,61 @@
-<!-- Welcome Header -->
-<h1 align="center">Hey there, I'm Issac 👋</h1>
+<h1 align="center">Issac Manova M</h1>
 
-<!-- Optional: Add a cool animated header / GIF -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Welcome!%20I'm%20Issac&animation=fadeIn&color=gradient" />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&amp;vCenter=true&amp;width=560&amp;pause=1400&amp;size=24&amp;lines=Quantum+Computing;Applied+Machine+Learning;Backend+Development" alt="Quantum computing, applied machine learning and backend development" />
 </p>
 
-<!-- Short Bio -->
-### 👨‍💻 About Me
-I’m **Issac Manova** — a Computer Science student passionate about **Quantum Computing**, **AI**, and **Full Stack Development**.  
-Currently exploring new technologies and building cool stuff with **Python**, **React**, and **Qiskit**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:issacmanovamanoharan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-B42318?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Issac" /></a>
+</p>
 
-📍 Based in **Coimbatore, India**
+I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React apps that let people explore data and run experiments. My goal is to become a **quantum software engineer**.
 
-🔭 I’m currently working on:
-- Learning advanced topics in quantum software development
-- Building real-world web applications with React & Node
-- Contributing to open-source projects
+## 🚀 Recent projects
 
-💬 Ask me about anything related to **AI, React, Python, or Quantum Dev**
+### FraudShield AI · [Live demo](https://fraudshield-ai-uvng.onrender.com/) · Private repository
 
-📫 **How to reach me:** issacmanovamanoharan@gmail.com  
-🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/issac-manova-m)
+If an analyst can review only 100 transactions, which model catches the most fraud? I built a dashboard that compares classical models with an SVM using a simulated quantum kernel and shows how many fraudulent transactions and false alarms it flags as the review limit changes.
 
----
+### CageLens · Private repository
 
-### 💻 Languages & Tools
-<!-- You can add badges/icons or lists here -->
-- Python 🐍
-- React ⚛️
-- Qiskit
-- Git & GitHub
-- HTML & CSS
-- Node.js & Express
+I built a UFC archive that keeps results hidden until you choose to reveal them. In **Blind Corner**, you can use anonymous fighter stats to predict a winner before seeing who fought and how the bout ended.
 
----
+### [AI Research Proposal Evaluation & R&D Discovery](https://github.com/IssacManova/AI-RD-Proposal-Evaluation-System)
 
-### 📊 GitHub Stats
-<!-- Optional: Add GitHub stats cards -->
-[![Issac’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=IssacManova&show_icons=true&theme=radical)](https://github.com/IssacManova)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IssacManova&layout=compact)](https://github.com/IssacManova)
+Reviewers can compare a proposal with earlier submissions and published papers. I used Sentence-BERT and FAISS to find related passages even when authors use different terminology. Reviewers make the final decision.
 
----
+## ⚛️ More projects
 
-### 🏆 Achievements & Highlights
-- 📌 Built various React projects & REST APIs
-- ⭐ Worked on quantum computing scripts using Qiskit
-- 🤝 Open-source contributor
+| Project | What you can try |
+| --- | --- |
+| [Quantum Teleportation](https://github.com/IssacManova/Quantum-Teleportation) | Follow a Qiskit simulation to see how entanglement and two classical bits transfer a qubit’s state. |
+| [Quantum Random Number Generator](https://github.com/IssacManova/Quantum-Random-Number-Generator) · [Demo](https://qrngen.netlify.app/) | Generate bit strings by simulating Hadamard gates and measuring the qubits. |
+| [Interview Confidence Analyzer](https://github.com/IssacManova/AI-Based-Multimodal-Interview-Confidence-Analyzer) | Explore how facial expressions, voice and transcript sentiment contribute to an estimated confidence score during a mock interview. |
 
----
+## 🛠 Tech stack
 
-### 📌 Pinned Projects
-Check out some of my featured work:
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, C++, JavaScript, SQL |
+| Quantum computing | Qiskit, Qiskit Aer |
+| Machine learning & search | scikit-learn, NumPy, pandas, Sentence Transformers, FAISS |
+| Web development | FastAPI, Spring Boot, Flask, Node.js, Express, React, HTML, CSS |
+| Databases | PostgreSQL, MySQL, SQLite, MongoDB |
+| Cloud & tools | Docker, Git, GitHub Actions, AWS, Postman, Figma |
 
-| Project | Description |
-| ------- | ----------- |
-| **demo** | Demo repo |
-| **Codsoft** | Python & Django project |
-| **React-Projects** | Collection of React apps |
-| **restapi_115** | REST API examples |
-| **restapi_1115** | Another REST API demo |
+## 🧩 Problem solving
 
----
+I practice data structures and algorithms in Java and C++.
 
-### 💬 Fun Facts
-- I love learning new languages & frameworks
-- I enjoy solving coding challenges daily
+[LeetCode](https://leetcode.com/u/issacmanovamanoharan/) · [HackerRank](https://www.hackerrank.com/profile/issacmanovamano1) · [CodeChef](https://www.codechef.com/users/issac_22) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/issacmanovadbms)
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=IssacManova&amp;theme=github-dark" alt="Issac Manova’s GitHub contribution streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IssacManova&amp;theme=github-dark&amp;hide_border=true" alt="Daily GitHub contributions by Issac Manova" />
+</p>
+
+<p align="center"><em>Consistency builds mastery.</em></p>
