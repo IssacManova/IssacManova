@@ -48,14 +48,23 @@ Reviewers can compare a proposal with earlier submissions and published papers. 
 
 I practice data structures and algorithms in Java and C++.
 
-[LeetCode](https://leetcode.com/u/issacmanovamanoharan/) · [HackerRank](https://www.hackerrank.com/profile/issacmanovamano1) · [CodeChef](https://www.codechef.com/users/issac_22) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/issacmanovadbms)
-
 ## 📊 GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=IssacManova&amp;theme=github-dark" alt="Issac Manova’s GitHub contribution streak" />
   <br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IssacManova&amp;theme=github-dark&amp;hide_border=true" alt="Daily GitHub contributions by Issac Manova" />
+</p>
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:issacmanovamanoharan@gmail.com"><img src="https://img.shields.io/badge/Email-B42318?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/issacmanovamanoharan/"><img src="https://img.shields.io/badge/LeetCode-24292F?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/issacmanovamano1"><img src="https://img.shields.io/badge/HackerRank-116B40?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank" /></a>
+  <a href="https://www.codechef.com/users/issac_22"><img src="https://img.shields.io/badge/CodeChef-654534?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/issacmanovadbms"><img src="https://img.shields.io/badge/GeeksforGeeks-217346?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=white" alt="GeeksforGeeks" /></a>
 </p>
 
 <p align="center"><em>Consistency builds mastery.</em></p>
