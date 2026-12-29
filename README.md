@@ -1,165 +1,215 @@
-<!-- HEADER -->
-<h1 align="center">Issac Manova M</h1>
+# 👋 Hey, I'm Issac Manova M
 
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=600&pause=1000&size=26&lines=Quantum+Computing+Enthusiast;Python+Developer;Full+Stack+Learner;AI+Explorer" 
-  />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=650&pause=1000&size=25&lines=AI%2FML+Enthusiast;Quantum+Computing+Explorer;Java+%26+Backend+Developer;Building+Intelligent+Systems](https://readme-typing-svg.herokuapp.com?center=true\&vCenter=true\&width=650\&pause=1000\&size=25\&lines=AI%2FML+Enthusiast;Quantum+Computing+Explorer;Java+%26+Backend+Developer;Building+Intelligent+Systems)" />
+\</p>
 
-<h3 align="center">Building Foundations in Quantum Computing, AI & Scalable Systems</h3>
+\<h3 align="center">Building Intelligent Applications at the Intersection of AI, Backend Engineering & Quantum Computing\</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/issac-manova-m">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:issacmanovamanoharan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/issac-manova-m](https://www.linkedin.com/in/issac-manova-m)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:issacmanovamanoharan\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student focused on building strong foundations in:
+I'm **Issac Manova**, a Computer Science and Engineering student passionate about software development, Artificial Intelligence and emerging computing technologies.
 
-- ⚛️ Quantum Computing & Algorithm Simulation  
-- 🤖 Artificial Intelligence & Machine Learning  
-- 🌐 Backend & Full Stack Development  
-- 🧠 Data Structures & Problem Solving  
+- 🤖 Interested in Artificial Intelligence & Machine Learning.
+- ⚛️ Exploring Quantum Computing and quantum algorithms using Qiskit.
+- ☕ Strengthening my Java and Spring Boot backend development skills.
+- 🌐 Building scalable applications and RESTful APIs.
+- 🧠 Passionate about Data Structures, Algorithms and problem-solving.
+- 🚀 Focused on developing practical, real-world software solutions.
 
-I believe in writing **efficient, scalable, and optimized code** while continuously improving algorithmic thinking.
-
----
-
-## 🚀 Currently Working On
-
-- Advanced Data Structures & Algorithms
-- Quantum circuit simulations using Qiskit
-- Backend architecture with Node & Express
-- Building real-world React applications
+I enjoy experimenting with new technologies, solving challenging problems and continuously improving my engineering skills.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Featured Projects
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🤖 1. AI-Based Research Proposal Evaluation & R&D Discovery System
+
+An intelligent human-in-the-loop platform for evaluating research proposals and discovering relevant academic literature.
+
+- IEEE structural validation across eight required sections.
+- Chunked Sentence-BERT embeddings and persistent FAISS vector search.
+- Multi-model Google Gemini evaluation with fallback and retry.
+- Semantic literature discovery using OpenAlex and arXiv.
+- Four-role access control with researcher, reviewer, administrator and common user portals.
+
+**Tech:** Python, FastAPI, React, TypeScript, MongoDB, Sentence-BERT, FAISS, Google Gemini.
+
+### 🛡️ 2. FraudShield AI
+
+A machine learning research platform comparing classical and simulated quantum fraud detection models.
+
+- Compares classical SVM and quantum SVM approaches.
+- Uses historical transaction data for fraud-ranking experiments.
+- Interactive review-budget simulator to analyze fraud detection and false alerts.
+- Four-qubit quantum encoding and quantum fidelity kernel.
+- Docker-based deployment, automated testing and GitHub Actions CI.
+
+**Tech:** Python, Scikit-learn, Qiskit, FastAPI, React, Docker, Machine Learning.
+
+🔗 [GitHub Repository](https://github.com/IssacManova/FraudShield-AI) | [Live Demo](https://fraudshield-ai-uvng.onrender.com/)
+
+### 🥊 3. CageLens
+
+A spoiler-safe historical UFC archive combined with an anonymous prediction game called Blind Corner.
+
+- Browse historical UFC events, fight cards and fighter profiles.
+- Spoiler-safe results with individual and full-event reveal controls.
+- Anonymous fight prediction game.
+- Historical archive powered by a compressed JSON dataset.
+- REST API with search, pagination and prediction endpoints.
+
+**Tech:** Python, FastAPI, JavaScript, HTML, CSS, Docker.
+
+🔗 [GitHub Repository](https://github.com/IssacManova/CageLens)
+
+### 🎯 4. AI-Based Multimodal Interview Confidence Analyzer
+
+An AI application that analyzes multiple communication signals to estimate interview confidence.
+
+- Facial expression analysis.
+- Speech recognition and voice analysis.
+- Text-based sentiment analysis.
+- Multimodal confidence estimation.
+
+**Tech:** Python, TensorFlow, Streamlit, FER, SpeechRecognition, TextBlob.
+
+### ⚛️ 5. Quantum Random Number Generator
+
+A web-based quantum random number generation project using quantum circuit simulation.
+
+- Uses Hadamard gates to generate quantum superposition.
+- Simulates quantum measurements using Qiskit.
+- Demonstrates quantum randomness through a web interface.
+
+🔗 [Live Project](https://qrngen.netlify.app/)
+
+### 🔍 6. Quantum Grover Search
+
+An implementation of Grover's quantum search algorithm.
+
+- Quantum search using amplitude amplification.
+- Quantum circuit construction and simulation.
+- Demonstrates the principles of quantum search.
+
+🔗 [Live Project](https://groversearcher.netlify.app/)
 
 ---
 
-### ⚙️ Backend & Web
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white) 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) 
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
+\</p>
+
+### ⚙️ Backend & Web Development
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://img.shields.io/badge/REST_API-02569B?style=for-the-badge](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
+\</p>
+
+### 🤖 AI, ML & Quantum Computing
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge\&logo=qiskit\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/FAISS-00599C?style=for-the-badge](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/NLP-4285F4?style=for-the-badge](https://img.shields.io/badge/NLP-4285F4?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
+\</p>
+
+### 🗄️ Databases
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite\&logoColor=white)" />
+\</p>
+
+### ☁️ Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)" />
+\</p>
 
 ---
 
-### 🗄 Database 
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## 🏆 Achievements & Experience
 
----
-
-### ☁️ Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) 
-![Thunder Client](https://img.shields.io/badge/Thunder%20Client-6C47FF?style=for-the-badge&logo=thunderbird&logoColor=white) 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) 
-![Cursor](https://img.shields.io/badge/Cursor%20-000000?style=for-the-badge&logo=cursor&logoColor=white) 
-![Anti-Gravity](https://img.shields.io/badge/Anti--Gravity-6C47FF?style=for-the-badge&logo=rocket&logoColor=white)
-
----
-
-### 🤖 AI & Quantum
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Quantum Computing](https://img.shields.io/badge/Quantum%20Computing-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-</p>
+- 🥇 Second Prize – SKCT Switch Coding Contest.
+- 🎓 Virtusa Engineering Excellence Scholarship recipient.
+- 🚀 Smart India Hackathon 2024 & 2025 – Quarterfinalist.
+- 💻 Python Developer Intern – CodSoft.
+- 🌐 Digital Marketing Intern – Vebbox Software Solutions.
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=IssacManova&theme=github-dark&v=2" />
-  <br/>
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=IssacManova&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=IssacManova\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IssacManova&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=IssacManova\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=IssacManova&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=IssacManova\&theme=github-dark\&hide_border=true)" />
+\</p>
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=IssacManova&theme=github-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=IssacManova\&theme=github-dark\&hide_border=true)" />
+\</p>
 
 ---
 
-## 📈 Contribution Graph
+## 🎯 Career Interests
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IssacManova&theme=github-dark&cache_seconds=300" />
-</p>
+Interested in building a career in software engineering, particularly in:
 
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|--------|-------------|
-| Quantum Random Number Generator | Web-based QRNG using Qiskit and Hadamard gate to generate true quantum randomness |
-| AI-Based Multimodal Interview Confidence Analyzer | AI system that analyzes facial expressions, speech, and text to evaluate interview confidence |
-| Quantum Phase Estimation | Implemented the QPE algorithm using Qiskit with quantum circuit simulation |
-| Healthcare Chatbot | Python-based chatbot for basic healthcare assistance using rule-based logic |
-| REST API Backend | Built scalable REST APIs using Node.js / FastAPI for backend services |
-| React Web Applications | Collection of responsive frontend applications built with React |
+- Artificial Intelligence & Machine Learning Engineering.
+- Backend Development and Distributed Systems.
+- Java and Spring Boot Engineering.
+- Quantum Software Development.
+- Scalable and Intelligent Software Applications.
 
 ---
 
-## 🎯 Career Direction
+## 📫 Let's Connect
 
-Aspiring **Quantum Software Engineer** with strong interest in:
-- Quantum Algorithms  
-- High-performance Computing  
-- AI-driven systems  
-- Product-based engineering roles  
+\<p align="center">   \<a href="[https://www.linkedin.com/in/issac-manova-m](https://www.linkedin.com/in/issac-manova-m)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" height="40" />   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:issacmanovamanoharan\@gmail.com">     \<img src="[https://cdn-icons-png.flaticon.com/512/732/732200.png](https://cdn-icons-png.flaticon.com/512/732/732200.png)" height="40" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://leetcode.com/u/issacmanovamanoharan/](https://leetcode.com/u/issacmanovamanoharan/)">     \<img src="[https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png](https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png)" height="40" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.hackerrank.com/profile/issacmanovamano1](https://www.hackerrank.com/profile/issacmanovamano1)">     \<img src="[https://cdn.simpleicons.org/hackerrank/00EA64](https://cdn.simpleicons.org/hackerrank/00EA64)" height="40" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.codechef.com/users/issac_22](https://www.codechef.com/users/issac_22)">     \<img src="[https://cdn.codechef.com/images/cc-logo.svg](https://cdn.codechef.com/images/cc-logo.svg)" height="40" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.geeksforgeeks.org/profile/issacmanovadbms](https://www.geeksforgeeks.org/profile/issacmanovadbms)">     \<img src="[https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg](https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg)" height="40" />   \</a> \</p>
 
 ---
 
-## 📫 Connect With Me
+\<p align="center">   \<i>"Consistency builds mastery. Every project is another step forward."\</i> \</p>
 
-<p align="left">
-
-<a href="https://www.linkedin.com/in/issac-manova-m">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40"/>
-</a>
-
-<a href="mailto:issacmanovamanoharan@gmail.com">
-<img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="40"/>
-</a>
-
-<a href="https://leetcode.com/u/issacmanovamanoharan/">
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="40"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/issacmanovamano1">
-<img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="40"/>
-</a>
-
-<a href="https://www.codechef.com/users/issac_22">
-<img src="https://cdn.codechef.com/images/cc-logo.svg" height="40"/>
-</a>
-<a href="https://www.geeksforgeeks.org/profile/issacmanovadbms">
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" height="40"/>
-</a>
-
-</p>
-
----
-
-> “Consistency builds mastery.”
+\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories. \</p>
