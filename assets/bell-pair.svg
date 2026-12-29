@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+<title id="title">Issac Manova · Bell pair</title>
+<desc id="desc">A Hadamard gate followed by a controlled X entangles two qubits initialized to zero. In the computational basis, 00 and 11 each occur with probability one half.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#08172d"/><stop offset="1" stop-color="#171336"/></linearGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#98c6ff" opacity=".13"/></pattern>
+  <linearGradient id="ink"><stop stop-color="#58f3da"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+  <g id="meter" stroke="#e4deff" stroke-width="2.5" fill="#28254b">
+    <rect x="-24" y="-24" width="48" height="48" rx="10"/>
+    <path d="M-15 9a15 15 0 0 1 30 0M0 9l9-22" fill="none"/>
+  </g>
+</defs>
+<style>
+  text {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#f1f5ff}
+  .label {font-size:17px; font-weight:600; letter-spacing:2px; fill:#aabddd}
+  .bit {font-size:26px; font-weight:bold}
+  @media (prefers-reduced-motion:no-preference) {
+    .pulse {animation:travel 5s linear infinite}
+    .bars {animation:light 5s ease-in-out infinite}
+    @keyframes travel {0%{transform:translateX(0);opacity:0} 6%,72%{opacity:1} 80%,100%{transform:translateX(384px);opacity:0}}
+    @keyframes light {0%,65%,100%{opacity:.78} 80%,90%{opacity:1}}
+  }
+</style>
+<rect width="960" height="250" rx="20" fill="url(#bg)"/>
+<rect width="960" height="250" rx="20" fill="url(#grid)"/>
+<path d="M572 30V220" stroke="#44486e"/>
+<path d="M38 44h28" stroke="#58f3da" stroke-width="4"/>
+<text class="label" x="82" y="50">BELL PAIR</text>
+<text class="label" x="610" y="50">IDEAL OUTCOMES</text>
+<text x="530" y="51" text-anchor="end" style="font-size:21px;fill:#c6bbff">(|00⟩ + |11⟩) / √2</text>
+<g class="bit">
+  <text x="36" y="118">|0⟩</text><text x="36" y="202">|0⟩</text>
+  <text x="610" y="118">00</text><text x="610" y="202">11</text>
+  <text x="924" y="118" text-anchor="end">50%</text><text x="924" y="202" text-anchor="end">50%</text>
+</g>
+<path d="M100 109H508M100 193H508" stroke="url(#ink)" stroke-width="3"/>
+<g class="pulse" fill="white" opacity="0">
+  <circle cx="102" cy="109" r="12" fill-opacity=".2"/><circle cx="102" cy="109" r="5"/>
+  <circle cx="102" cy="193" r="12" fill-opacity=".2"/><circle cx="102" cy="193" r="5"/>
+</g>
+<rect x="170" y="85" width="48" height="48" rx="10" fill="#58f3da"/>
+<text x="194" y="119" text-anchor="middle" style="font-size:30px;font-weight:bold;fill:#08172d">H</text>
+<path d="M340 109V193" stroke="#90cbf8" stroke-width="3"/>
+<circle cx="340" cy="109" r="9" fill="#90cbf8"/>
+<circle cx="340" cy="193" r="19" fill="#111932" stroke="#90cbf8" stroke-width="3"/>
+<path d="M321 193h38M340 174v38" stroke="#90cbf8" stroke-width="3"/>
+<use href="#meter" x="506" y="109"/><use href="#meter" x="506" y="193"/>
+<g fill="#343352"><rect x="666" y="99" width="182" height="20" rx="6"/><rect x="666" y="183" width="182" height="20" rx="6"/></g>
+<g class="bars"><rect x="666" y="99" width="91" height="20" rx="6" fill="#58f3da"/><rect x="666" y="183" width="91" height="20" rx="6" fill="#b39aff"/></g>
+</svg>
