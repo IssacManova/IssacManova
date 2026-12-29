@@ -17,6 +17,21 @@
 
 I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React apps that let people explore data and run experiments. My goal is to become a **quantum software engineer**.
 
+## ⚛️ A two-qubit challenge
+
+![Bell pair circuit with a Hadamard and a CNOT gate. The ideal outcomes are 00 and 11, each with 50% probability.](./assets/bell-pair.svg)
+
+Both qubits start at zero. With the circuit above, the two measurements always agree. **If you remove the CNOT gate, how often will they agree?**
+
+<details>
+<summary>Reveal the answer</summary>
+
+**Half the time.** The Hadamard gate gives the top qubit equal chances of measuring 0 or 1. Without the CNOT, the bottom qubit stays at 0. They agree only when the top qubit also reads 0.
+
+With the CNOT in place, the two qubits form a Bell pair. That shared entanglement is also a key ingredient in my [<img src="https://skillicons.dev/icons?i=github" height="18" alt="GitHub" /> quantum teleportation simulator](https://github.com/IssacManova/Quantum-Teleportation).
+
+</details>
+
 ## 🚀 Recent projects
 
 ### 🛡️ FraudShield AI · [![Live Demo](https://img.shields.io/badge/Live_Demo-23262F?style=for-the-badge&logo=render&logoColor=white)](https://fraudshield-ai-uvng.onrender.com/) · 🔒 Private repository
