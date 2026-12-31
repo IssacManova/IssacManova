@@ -54,60 +54,11 @@ Reviewers can compare a proposal with earlier submissions and published papers. 
 | [<img src="https://skillicons.dev/icons?i=github" height="20" alt="GitHub" /> Quantum Random Number Generator](https://github.com/IssacManova/Quantum-Random-Number-Generator) · [![Demo](https://img.shields.io/badge/Demo-076A70?style=for-the-badge&logo=netlify&logoColor=white)](https://qrngen.netlify.app/) | Generate bit strings by simulating Hadamard gates and measuring the qubits. |
 | [<img src="https://skillicons.dev/icons?i=github" height="20" alt="GitHub" /> Interview Confidence Analyzer](https://github.com/IssacManova/AI-Based-Multimodal-Interview-Confidence-Analyzer) | Explore how facial expressions, voice and transcript sentiment contribute to an estimated confidence score during a mock interview. |
 
-## 🛠 Tech stack
+<h2 align="center">Skills</h2>
 
-### 💻 Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-BD4700?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### ⚙️ Backend & Web
-
-![FastAPI](https://img.shields.io/badge/FastAPI-007F73?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-397A17?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-306C32?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-222222?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-2563AB?style=for-the-badge&logo=swagger&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-126D43?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### 🤖 AI & Machine Learning
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-994600?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-165D82?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFCC33?style=for-the-badge&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/FAISS-1363BF?style=for-the-badge&logo=meta&logoColor=white)
-
-### ⚛️ Quantum Computing
-
-![Quantum Computing](https://img.shields.io/badge/Quantum_Computing-49227A?style=for-the-badge&logo=qiskit&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![Qiskit Aer](https://img.shields.io/badge/Qiskit_Aer-502D91?style=for-the-badge&logo=qiskit&logoColor=white)
-
-### ☁️ Cloud & Tools
-
-![Docker](https://img.shields.io/badge/Docker-1264BB?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-D43B23?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-205CBB?style=for-the-badge&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-C33E13?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-8E37B8?style=for-the-badge&logo=figma&logoColor=white)
-
-<img src="https://skillicons.dev/icons?i=aws" height="26" alt="AWS" align="absmiddle" /> AWS &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="26" alt="VS Code" align="absmiddle" /> VS Code &nbsp; <img src="https://raw.githubusercontent.com/thunderclient/thunder-client-support/main/images/thunder-icon.png" height="26" alt="Thunder Client" align="absmiddle" /> Thunder Client &nbsp; <img src="https://cdn.simpleicons.org/cursor/222222/FFFFFF" height="26" alt="Cursor" align="absmiddle" /> Cursor &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/antigravity-color.svg" height="26" alt="Antigravity" align="absmiddle" /> Antigravity
+<p align="center">
+  <img src="./assets/skills.svg" width="552" alt="C++, Java, Python, JavaScript, React, Node.js, HTML5, CSS, Spring Boot, Express, MySQL, MongoDB, SQLite, PostgreSQL, SQL, Docker, Git, GitHub, VS Code, Figma, Postman, FastAPI, Flask, REST API, Machine Learning, scikit-learn, NumPy, pandas, Sentence Transformers, FAISS, Quantum Computing, Qiskit, Qiskit Aer, AWS, GitHub Actions, Thunder Client, Cursor, Antigravity" />
+</p>
 
 ---
 
