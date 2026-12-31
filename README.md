@@ -1,52 +1,24 @@
 <h1 align="center">Issac Manova M</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&amp;vCenter=true&amp;width=560&amp;pause=1400&amp;size=24&amp;lines=Quantum+Computing;Applied+Machine+Learning;Backend+Development" alt="Quantum computing, applied machine learning and backend development" />
-</p>
-
 <h3 align="center">Quantum Computing · Machine Learning · Full Stack Development</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:issacmanovamanoharan@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="30" alt="Gmail" title="Gmail" /></a>
-</p>
+I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React applications for exploring data and simulating quantum circuits. My goal is to become a quantum software engineer.
 
----
+## Featured projects
 
-## 👨‍💻 About Me
+### FraudShield AI · [![Live Demo](https://img.shields.io/badge/Live_Demo-23262F?style=for-the-badge&logo=render&logoColor=white)](https://fraudshield-ai-uvng.onrender.com/) · Private repository
 
-I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React apps that let people explore data and run experiments. My goal is to become a **quantum software engineer**.
+I built a dashboard that compares classical fraud detectors with a support vector machine using a simulated quantum kernel. Analysts can change the review limit to see how many fraudulent transactions each model catches and how many false alarms it raises.
 
-## ⚛️ A two-qubit challenge
+### CageLens · Private repository
 
-![Bell pair circuit with a Hadamard and a CNOT gate. The ideal outcomes are 00 and 11, each with 50% probability.](./assets/bell-pair.svg)
-
-Both qubits start at zero. With the circuit above, the two measurements always agree. **If you remove the CNOT gate, how often will they agree?**
-
-<details>
-<summary>Reveal the answer</summary>
-
-**Half the time.** The Hadamard gate gives the top qubit equal chances of measuring 0 or 1. Without the CNOT, the bottom qubit stays at 0. They agree only when the top qubit also reads 0.
-
-With the CNOT in place, the two qubits form a Bell pair. That shared entanglement is also a key ingredient in my [<img src="https://skillicons.dev/icons?i=github" height="18" alt="GitHub" /> quantum teleportation simulator](https://github.com/IssacManova/Quantum-Teleportation).
-
-</details>
-
-## 🚀 Recent projects
-
-### 🛡️ FraudShield AI · [![Live Demo](https://img.shields.io/badge/Live_Demo-23262F?style=for-the-badge&logo=render&logoColor=white)](https://fraudshield-ai-uvng.onrender.com/) · 🔒 Private repository
-
-If an analyst can review only 100 transactions, which model catches the most fraud? I built a dashboard that compares classical models with an SVM using a simulated quantum kernel and shows how many fraudulent transactions and false alarms it flags as the review limit changes.
-
-### 🥊 CageLens · 🔒 Private repository
-
-I built a UFC archive that keeps results hidden until you choose to reveal them. In **Blind Corner**, you can use anonymous fighter stats to predict a winner before seeing who fought and how the bout ended.
+This UFC archive hides results until you reveal them. In **Blind Corner**, you predict a winner from anonymous fighter statistics before seeing the names and the result.
 
 ### [<img src="https://skillicons.dev/icons?i=github" height="20" alt="GitHub" /> AI Research Proposal Evaluation & R&D Discovery](https://github.com/IssacManova/AI-RD-Proposal-Evaluation-System)
 
-Reviewers can compare a proposal with earlier submissions and published papers. I used Sentence-BERT and FAISS to find related passages even when authors use different terminology. Reviewers make the final decision.
+I used Sentence-BERT and FAISS to help reviewers find related passages in past proposals and published papers, even when authors use different terminology.
 
-## ⚛️ More projects
+## More projects
 
 | Project | What you can try |
 | --- | --- |
@@ -60,27 +32,32 @@ Reviewers can compare a proposal with earlier submissions and published papers. 
   <img src="./assets/skills.svg" width="552" alt="C++, Java, Python, JavaScript, React, Node.js, HTML5, CSS, Spring Boot, Express, MySQL, MongoDB, SQLite, PostgreSQL, SQL, Docker, Git, GitHub, VS Code, Figma, Postman, FastAPI, Flask, REST API, Machine Learning, scikit-learn, NumPy, pandas, Sentence Transformers, FAISS, Quantum Computing, Qiskit, Qiskit Aer, AWS, GitHub Actions, Thunder Client, Cursor, Antigravity" />
 </p>
 
----
+## A two-qubit challenge
 
-## 🧩 Problem solving
+![Bell pair circuit with a Hadamard and a CNOT gate. The ideal outcomes are 00 and 11, each with 50% probability.](./assets/bell-pair.svg)
 
-I practice data structures and algorithms in Java and C++.
+Both qubits start at zero. With the circuit above, the two measurements always agree. **If you remove the CNOT gate, how often will they agree?**
 
-## 📊 GitHub activity
+<details>
+<summary>Reveal the answer</summary>
+
+**Half the time.** The Hadamard gate gives the top qubit equal chances of measuring 0 or 1. Without the CNOT, the bottom qubit stays at 0. They agree only when the top qubit also reads 0.
+
+With the CNOT, the qubits form an entangled Bell pair..
+
+</details>
+
+## GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=IssacManova&amp;theme=github-dark" alt="Issac Manova’s GitHub contribution streak" />
 </p>
 
-## 📈 Contribution Graph
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IssacManova&amp;theme=github-dark&amp;hide_border=true" alt="Daily GitHub contributions by Issac Manova" />
 </p>
 
----
-
-## 📫 Connect With Me
+## Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
@@ -90,5 +67,3 @@ I practice data structures and algorithms in Java and C++.
   <a href="https://www.codechef.com/users/issac_22"><img src="https://cdn.simpleicons.org/codechef/995D36" height="40" alt="CodeChef" title="CodeChef" /></a>&nbsp;&nbsp;
   <a href="https://www.geeksforgeeks.org/profile/issacmanovadbms"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F9D51" height="40" alt="GeeksforGeeks" title="GeeksforGeeks" /></a>
 </p>
-
-<p align="center"><em>Consistency builds mastery.</em></p>
