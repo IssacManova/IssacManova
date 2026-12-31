@@ -3,7 +3,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?center=true&amp;vCenter=true&amp;width=560&amp;pause=1400&amp;size=24&amp;lines=Quantum+Computing;Applied+Machine+Learning;Backend+Development" alt="Quantum computing, applied machine learning and backend development" />
 </p>
----
 
 ## 👨‍💻 About Me
 
