@@ -3,12 +3,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?center=true&amp;vCenter=true&amp;width=560&amp;pause=1400&amp;size=24&amp;lines=Quantum+Computing;Applied+Machine+Learning;Backend+Development" alt="Quantum computing, applied machine learning and backend development" />
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:issacmanovamanoharan@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="30" alt="Gmail" title="Gmail" /></a>
-</p>
-
 ---
 
 ## 👨‍💻 About Me
