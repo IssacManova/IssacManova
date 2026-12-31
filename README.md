@@ -1,8 +1,36 @@
 <h1 align="center">Issac Manova M</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&amp;vCenter=true&amp;width=560&amp;pause=1400&amp;size=24&amp;lines=Quantum+Computing;Applied+Machine+Learning;Backend+Development" alt="Quantum computing, applied machine learning and backend development" />
+</p>
+
 <h3 align="center">Quantum Computing · Machine Learning · Full Stack Development</h3>
 
-I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React applications for exploring data and simulating quantum circuits. My goal is to become a quantum software engineer.
+<p align="center">
+  <a href="https://www.linkedin.com/in/issac-manova-m"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:issacmanovamanoharan@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="30" alt="Gmail" title="Gmail" /></a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a final-year Computer Science and Engineering student at **Sri Krishna College of Technology, Coimbatore**. I build Python APIs and React apps that let people explore data and run experiments. My goal is to become a **quantum software engineer**.
+
+## ⚛️ A two-qubit challenge
+
+![Bell pair circuit with a Hadamard and a CNOT gate. The ideal outcomes are 00 and 11, each with 50% probability.](./assets/bell-pair.svg)
+
+Both qubits start at zero. With the circuit above, the two measurements always agree. **If you remove the CNOT gate, how often will they agree?**
+
+<details>
+<summary>Reveal the answer</summary>
+
+**Half the time.** The Hadamard gate gives the top qubit equal chances of measuring 0 or 1. Without the CNOT, the bottom qubit stays at 0. They agree only when the top qubit also reads 0.
+
+With the CNOT in place, the two qubits form a Bell pair. That shared entanglement is also a key ingredient in my [<img src="https://skillicons.dev/icons?i=github" height="18" alt="GitHub" /> quantum teleportation simulator](https://github.com/IssacManova/Quantum-Teleportation).
+
+</details>
 
 ## Featured projects
 
@@ -31,21 +59,6 @@ I used Sentence-BERT and FAISS to help reviewers find related passages in past p
 <p align="center">
   <img src="./assets/skills.svg" width="552" alt="C++, Java, Python, JavaScript, React, Node.js, HTML5, CSS, Spring Boot, Express, MySQL, MongoDB, SQLite, PostgreSQL, SQL, Docker, Git, GitHub, VS Code, Figma, Postman, FastAPI, Flask, REST API, Machine Learning, scikit-learn, NumPy, pandas, Sentence Transformers, FAISS, Quantum Computing, Qiskit, Qiskit Aer, AWS, GitHub Actions, Thunder Client, Cursor, Antigravity" />
 </p>
-
-## A two-qubit challenge
-
-![Bell pair circuit with a Hadamard and a CNOT gate. The ideal outcomes are 00 and 11, each with 50% probability.](./assets/bell-pair.svg)
-
-Both qubits start at zero. With the circuit above, the two measurements always agree. **If you remove the CNOT gate, how often will they agree?**
-
-<details>
-<summary>Reveal the answer</summary>
-
-**Half the time.** The Hadamard gate gives the top qubit equal chances of measuring 0 or 1. Without the CNOT, the bottom qubit stays at 0. They agree only when the top qubit also reads 0.
-
-With the CNOT, the qubits form an entangled Bell pair..
-
-</details>
 
 ## GitHub activity
 
